@@ -1,0 +1,5 @@
+{"tanggal":"2026-01-10 11:53:35","nama":"Erik setyo wibowo","email":"richch1330@gmail.com","telepon":"082131234655","alamat":"dusun sugihwras prambon","produk_id":"2","jumlah":"2","produk":"Tape Singkong Kecil 500gr","total":50000}
+{"tanggal":"2026-01-10 21:51:41","nama":"Erik setyo wibowo","email":"richch1330@gmail.com","telepon":"082131234655","alamat":"we","produk_id":"5","jumlah":"2","produk":"Tape Singkong Besar 800gr","total":60000}
+{"tanggal":"2026-01-10 21:54:50","nama":"Erik setyo wibowo","email":"richch1330@gmail.com","telepon":"082131234655","alamat":"we","produk_id":"5","jumlah":"2","produk":"Tape Singkong Besar 800gr","total":60000}
+{"tanggal":"2026-01-10 21:55:01","nama":"Erik setyo wibowo","email":"richch1330@gmail.com","telepon":"082131234655","alamat":"we","produk_id":"5","jumlah":"2","produk":"Tape Singkong Besar 800gr","total":60000}
+{"tanggal":"2026-01-11 01:33:12","nama":"Erik setyo wibowo","email":"richch1330@gmail.com","telepon":"082131234655","alamat":"sdfghjnkl;kjhgnfcdbxvxdfcfvghb","produk_id":"1","jumlah":"3","produk":"Tape Singkong Besar 500gr","total":75000}
